@@ -12,6 +12,12 @@ configs:
 
 # Apidly GPU benchmarks, November 2026
 
+[![Code: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](./LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](./LICENSE-DATA.txt)
+[![Docs](https://img.shields.io/badge/docs-apidly.com-informational)](https://apidly.com/docs)
+
+![Transformer tokens per second across the measured GPU classes](./chart-transformer-tokens-per-second.png)
+
 Measured performance of 13 GPU classes on five synthetic tests, published by [APIDLY LTD](https://apidly.com) as the same figures shown on the "measured performance" section of its GPU pages. Runs took place on 21 and 22 November 2026.
 
 ## Files
