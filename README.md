@@ -1,0 +1,53 @@
+---
+license: cc-by-4.0
+pretty_name: Apidly GPU benchmarks (November 2026)
+language: [en]
+tags: [gpu, benchmark, performance, tflops, resnet-50, transformer, inference]
+size_categories: [n<1K]
+task_categories: [other]
+configs:
+  - config_name: default
+    data_files: data/benchmarks-2026-11.csv
+---
+
+# Apidly GPU benchmarks, November 2026
+
+Measured performance of 13 GPU classes on five synthetic tests, published by [APIDLY LTD](https://apidly.com) as the same figures shown on the "measured performance" section of its GPU pages. Runs took place on 21 and 22 November 2026.
+
+## Files
+
+- `data/benchmarks-2026-11.csv` and `.json`: 65 rows (13 classes x 5 tests).
+- `methodology.md`: exactly how each test runs.
+- `scripts/bench.py`, `scripts/run.sh`: the harness (Apache-2.0). `scripts/export.py`: builds the data files. `scripts/validate.py`: schema check (`python3 scripts/validate.py`).
+
+## Columns
+
+`gpu_class`, `gpu_count`, `test`, `metric`, `value` (median across runs), `unit`, `measured_date` (latest run of the class), `runs` (launches behind the median).
+
+## Medians per GPU class
+
+| GPU class | Runs | FP16 TFLOPS | FP32 TFLOPS | ResNet-50 img/s | Transformer tok/s | VRAM copy GB/s |
+|---|---:|---:|---:|---:|---:|---:|
+| GTX 1070 | 2 | 5.42 | 5.15 | 299 | 13886 | 202 |
+| GTX 1080 Ti | 2 | 6.66 | 8.46 | 493 | 21581 | 356 |
+| RTX 2060 | 3 | 28.08 | 6.36 | 1237 | 67308 | 280 |
+| RTX 2080 Ti | 2 | 55.79 | 12.21 | 2321 | 124995 | 532 |
+| RTX 3060 | 2 | 25.18 | 6.83 | 976 | 48177 | 337 |
+| RTX 3060 Ti | 1 | 34.12 | 8.94 | 1679 | 79141 | 420 |
+| RTX 3070 | 1 | 43.03 | 10.95 | 1853 | 99601 | 416 |
+| RTX 3080 | 1 | 59.10 | 18.60 | 2769 | 141240 | 686 |
+| RTX 3090 | 2 | 69.30 | 22.59 | 3326 | 173515 | 839 |
+| RTX 4060 | 2 | 31.75 | 7.97 | 1298 | 80316 | 251 |
+| RTX 4070 SUPER | 2 | 71.08 | 20.88 | 2637 | 161593 | 429 |
+| RTX 4080 SUPER | 1 | 102.69 | 32.16 | 3896 | 204976 | 626 |
+| RTX A4000 | 2 | 62.15 | 9.44 | 1767 | 110368 | 338 |
+
+FP16/FP32 = square matrix-multiply throughput (FP32 with TF32 off); ResNet-50 = FP16 inference, batch 64; Transformer = 12-layer 124 M-parameter forward pass, FP16, batch 8 x 512 tokens; VRAM copy = device-to-device copy bandwidth. Each class was measured on 1 to 3 runs, so small differences are within noise. See [methodology.md](methodology.md).
+
+## Licence
+
+Data: [CC BY 4.0](LICENSE-DATA.txt) (credit "APIDLY LTD, apidly.com"). Scripts: [Apache-2.0](LICENSE).
+
+## Citation
+
+See [CITATION.cff](CITATION.cff). Apidly GPU benchmarks, November 2026. APIDLY LTD, 2026. https://apidly.com

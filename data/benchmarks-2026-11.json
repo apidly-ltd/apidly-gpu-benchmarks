@@ -1,0 +1,652 @@
+[
+  {
+    "gpu_class": "GTX 1070",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 5.417,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-21",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1070",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 5.154,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-21",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1070",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 298.829,
+    "unit": "images/s",
+    "measured_date": "2026-11-21",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1070",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 13885.669,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-21",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1070",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 201.858,
+    "unit": "GB/s",
+    "measured_date": "2026-11-21",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1080 Ti",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 6.663,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1080 Ti",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 8.465,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1080 Ti",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 492.51,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1080 Ti",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 21580.543,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "GTX 1080 Ti",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 355.601,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 2060",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 28.081,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 3
+  },
+  {
+    "gpu_class": "RTX 2060",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 6.363,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 3
+  },
+  {
+    "gpu_class": "RTX 2060",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 1236.817,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 3
+  },
+  {
+    "gpu_class": "RTX 2060",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 67308.341,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 3
+  },
+  {
+    "gpu_class": "RTX 2060",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 280.164,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 3
+  },
+  {
+    "gpu_class": "RTX 2080 Ti",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 55.791,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 2080 Ti",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 12.213,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 2080 Ti",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 2320.845,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 2080 Ti",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 124994.921,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 2080 Ti",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 532.272,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3060",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 25.184,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3060",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 6.833,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3060",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 975.975,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3060",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 48177.232,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3060",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 337.417,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3060 Ti",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 34.118,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3060 Ti",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 8.942,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3060 Ti",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 1679.23,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3060 Ti",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 79141.413,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3060 Ti",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 419.976,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3070",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 43.027,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3070",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 10.946,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3070",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 1852.868,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3070",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 99601.477,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3070",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 416.019,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3080",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 59.101,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3080",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 18.599,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3080",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 2768.549,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3080",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 141240.446,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3080",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 686.241,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 3090",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 69.299,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3090",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 22.588,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3090",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 3325.719,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3090",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 173515.394,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 3090",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 838.699,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4060",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 31.746,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4060",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 7.973,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4060",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 1298.392,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4060",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 80316.448,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4060",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 251.066,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4070 SUPER",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 71.083,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4070 SUPER",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 20.878,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4070 SUPER",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 2636.629,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4070 SUPER",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 161593.221,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4070 SUPER",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 429.246,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX 4080 SUPER",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 102.691,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 4080 SUPER",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 32.156,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 4080 SUPER",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 3895.902,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 4080 SUPER",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 204975.952,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX 4080 SUPER",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 625.922,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 1
+  },
+  {
+    "gpu_class": "RTX A4000",
+    "gpu_count": 1,
+    "test": "matmul-fp16",
+    "metric": "tflops",
+    "value": 62.154,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX A4000",
+    "gpu_count": 1,
+    "test": "matmul-fp32",
+    "metric": "tflops",
+    "value": 9.443,
+    "unit": "TFLOPS",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX A4000",
+    "gpu_count": 1,
+    "test": "resnet50-infer",
+    "metric": "images_per_s",
+    "value": 1766.595,
+    "unit": "images/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX A4000",
+    "gpu_count": 1,
+    "test": "transformer-fwd",
+    "metric": "tokens_per_s",
+    "value": 110367.542,
+    "unit": "tokens/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  },
+  {
+    "gpu_class": "RTX A4000",
+    "gpu_count": 1,
+    "test": "vram-copy",
+    "metric": "gb_per_s",
+    "value": 337.844,
+    "unit": "GB/s",
+    "measured_date": "2026-11-22",
+    "runs": 2
+  }
+]
