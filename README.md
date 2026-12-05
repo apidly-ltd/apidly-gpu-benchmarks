@@ -48,6 +48,10 @@ FP16/FP32 = square matrix-multiply throughput (FP32 with TF32 off); ResNet-50 = 
 
 Data: [CC BY 4.0](LICENSE-DATA.txt) (credit "APIDLY LTD, apidly.com"). Scripts: [Apache-2.0](LICENSE).
 
+## Contributing
+
+Found a wrong number or want another GPU class measured? See [CONTRIBUTING.md](CONTRIBUTING.md). Docs and GPU pages: [apidly.com](https://apidly.com).
+
 ## Citation
 
 See [CITATION.cff](CITATION.cff). Apidly GPU benchmarks, November 2026. APIDLY LTD, 2026. https://apidly.com
