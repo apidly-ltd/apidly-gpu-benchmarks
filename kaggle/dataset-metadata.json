@@ -1,0 +1,69 @@
+{
+  "title": "Apidly GPU benchmarks, Nov 2026",
+  "id": "[OWNER_KAGGLE]/apidly-gpu-benchmarks",
+  "subtitle": "Measured performance of 13 GPU classes on five synthetic tests",
+  "description": "Measured performance of 13 GPU classes on five synthetic tests (FP16 and FP32 matrix multiply, ResNet-50 inference, transformer forward pass, VRAM copy bandwidth), run on 21 and 22 November 2026. Published by APIDLY LTD (https://apidly.com). 65 rows: 13 classes x 5 tests. Method: https://github.com/apidly-ltd/apidly-gpu-benchmarks/blob/main/methodology.md. Licence CC BY 4.0, credit \"APIDLY LTD, apidly.com\".",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "gpu",
+    "benchmark",
+    "tflops",
+    "resnet-50",
+    "transformer",
+    "inference"
+  ],
+  "resources": [
+    {
+      "path": "benchmarks-2026-11.csv",
+      "description": "One row per GPU class and test (65 rows).",
+      "schema": {
+        "fields": [
+          {
+            "name": "gpu_class",
+            "description": "GPU model class, e.g. RTX 3090",
+            "type": "string"
+          },
+          {
+            "name": "gpu_count",
+            "description": "Number of GPUs in the measured configuration",
+            "type": "integer"
+          },
+          {
+            "name": "test",
+            "description": "Test id: matmul-fp16, matmul-fp32, resnet50-infer, transformer-fwd or vram-copy",
+            "type": "string"
+          },
+          {
+            "name": "metric",
+            "description": "Metric name, e.g. tflops, images_per_s",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "description": "Median across runs",
+            "type": "number"
+          },
+          {
+            "name": "unit",
+            "description": "Unit of value, e.g. TFLOPS, images/s",
+            "type": "string"
+          },
+          {
+            "name": "measured_date",
+            "description": "Date of the latest run of the class (YYYY-MM-DD)",
+            "type": "string"
+          },
+          {
+            "name": "runs",
+            "description": "Number of launches behind the median",
+            "type": "integer"
+          }
+        ]
+      }
+    }
+  ]
+}

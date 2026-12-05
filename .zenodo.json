@@ -1,0 +1,16 @@
+{
+  "title": "Apidly GPU benchmarks, November 2026",
+  "description": "Measured performance of 13 GPU classes on five synthetic tests (FP16 and FP32 matrix multiply, ResNet-50 inference, transformer forward pass, VRAM copy bandwidth), run on 21 and 22 November 2026. Published by APIDLY LTD as the same figures shown on the measured performance section of its GPU pages. 65 rows (13 classes x 5 tests) in CSV and JSON, with methodology and the benchmark harness.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "publication_date": "2026-12-04",
+  "version": "2026-11",
+  "creators": [{"name": "APIDLY LTD"}],
+  "keywords": ["gpu", "benchmark", "tflops", "resnet-50", "transformer", "inference"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/apidly-ltd/apidly-gpu-benchmarks", "relation": "isSupplementTo", "scheme": "url", "resource_type": "software"},
+    {"identifier": "https://apidly.com/docs/benchmarks", "relation": "isDocumentedBy", "scheme": "url"}
+  ]
+}

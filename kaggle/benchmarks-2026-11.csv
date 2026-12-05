@@ -1,0 +1,66 @@
+gpu_class,gpu_count,test,metric,value,unit,measured_date,runs
+GTX 1070,1,matmul-fp16,tflops,5.417,TFLOPS,2026-11-21,2
+GTX 1070,1,matmul-fp32,tflops,5.154,TFLOPS,2026-11-21,2
+GTX 1070,1,resnet50-infer,images_per_s,298.829,images/s,2026-11-21,2
+GTX 1070,1,transformer-fwd,tokens_per_s,13885.669,tokens/s,2026-11-21,2
+GTX 1070,1,vram-copy,gb_per_s,201.858,GB/s,2026-11-21,2
+GTX 1080 Ti,1,matmul-fp16,tflops,6.663,TFLOPS,2026-11-22,2
+GTX 1080 Ti,1,matmul-fp32,tflops,8.465,TFLOPS,2026-11-22,2
+GTX 1080 Ti,1,resnet50-infer,images_per_s,492.51,images/s,2026-11-22,2
+GTX 1080 Ti,1,transformer-fwd,tokens_per_s,21580.543,tokens/s,2026-11-22,2
+GTX 1080 Ti,1,vram-copy,gb_per_s,355.601,GB/s,2026-11-22,2
+RTX 2060,1,matmul-fp16,tflops,28.081,TFLOPS,2026-11-22,3
+RTX 2060,1,matmul-fp32,tflops,6.363,TFLOPS,2026-11-22,3
+RTX 2060,1,resnet50-infer,images_per_s,1236.817,images/s,2026-11-22,3
+RTX 2060,1,transformer-fwd,tokens_per_s,67308.341,tokens/s,2026-11-22,3
+RTX 2060,1,vram-copy,gb_per_s,280.164,GB/s,2026-11-22,3
+RTX 2080 Ti,1,matmul-fp16,tflops,55.791,TFLOPS,2026-11-22,2
+RTX 2080 Ti,1,matmul-fp32,tflops,12.213,TFLOPS,2026-11-22,2
+RTX 2080 Ti,1,resnet50-infer,images_per_s,2320.845,images/s,2026-11-22,2
+RTX 2080 Ti,1,transformer-fwd,tokens_per_s,124994.921,tokens/s,2026-11-22,2
+RTX 2080 Ti,1,vram-copy,gb_per_s,532.272,GB/s,2026-11-22,2
+RTX 3060,1,matmul-fp16,tflops,25.184,TFLOPS,2026-11-22,2
+RTX 3060,1,matmul-fp32,tflops,6.833,TFLOPS,2026-11-22,2
+RTX 3060,1,resnet50-infer,images_per_s,975.975,images/s,2026-11-22,2
+RTX 3060,1,transformer-fwd,tokens_per_s,48177.232,tokens/s,2026-11-22,2
+RTX 3060,1,vram-copy,gb_per_s,337.417,GB/s,2026-11-22,2
+RTX 3060 Ti,1,matmul-fp16,tflops,34.118,TFLOPS,2026-11-22,1
+RTX 3060 Ti,1,matmul-fp32,tflops,8.942,TFLOPS,2026-11-22,1
+RTX 3060 Ti,1,resnet50-infer,images_per_s,1679.23,images/s,2026-11-22,1
+RTX 3060 Ti,1,transformer-fwd,tokens_per_s,79141.413,tokens/s,2026-11-22,1
+RTX 3060 Ti,1,vram-copy,gb_per_s,419.976,GB/s,2026-11-22,1
+RTX 3070,1,matmul-fp16,tflops,43.027,TFLOPS,2026-11-22,1
+RTX 3070,1,matmul-fp32,tflops,10.946,TFLOPS,2026-11-22,1
+RTX 3070,1,resnet50-infer,images_per_s,1852.868,images/s,2026-11-22,1
+RTX 3070,1,transformer-fwd,tokens_per_s,99601.477,tokens/s,2026-11-22,1
+RTX 3070,1,vram-copy,gb_per_s,416.019,GB/s,2026-11-22,1
+RTX 3080,1,matmul-fp16,tflops,59.101,TFLOPS,2026-11-22,1
+RTX 3080,1,matmul-fp32,tflops,18.599,TFLOPS,2026-11-22,1
+RTX 3080,1,resnet50-infer,images_per_s,2768.549,images/s,2026-11-22,1
+RTX 3080,1,transformer-fwd,tokens_per_s,141240.446,tokens/s,2026-11-22,1
+RTX 3080,1,vram-copy,gb_per_s,686.241,GB/s,2026-11-22,1
+RTX 3090,1,matmul-fp16,tflops,69.299,TFLOPS,2026-11-22,2
+RTX 3090,1,matmul-fp32,tflops,22.588,TFLOPS,2026-11-22,2
+RTX 3090,1,resnet50-infer,images_per_s,3325.719,images/s,2026-11-22,2
+RTX 3090,1,transformer-fwd,tokens_per_s,173515.394,tokens/s,2026-11-22,2
+RTX 3090,1,vram-copy,gb_per_s,838.699,GB/s,2026-11-22,2
+RTX 4060,1,matmul-fp16,tflops,31.746,TFLOPS,2026-11-22,2
+RTX 4060,1,matmul-fp32,tflops,7.973,TFLOPS,2026-11-22,2
+RTX 4060,1,resnet50-infer,images_per_s,1298.392,images/s,2026-11-22,2
+RTX 4060,1,transformer-fwd,tokens_per_s,80316.448,tokens/s,2026-11-22,2
+RTX 4060,1,vram-copy,gb_per_s,251.066,GB/s,2026-11-22,2
+RTX 4070 SUPER,1,matmul-fp16,tflops,71.083,TFLOPS,2026-11-22,2
+RTX 4070 SUPER,1,matmul-fp32,tflops,20.878,TFLOPS,2026-11-22,2
+RTX 4070 SUPER,1,resnet50-infer,images_per_s,2636.629,images/s,2026-11-22,2
+RTX 4070 SUPER,1,transformer-fwd,tokens_per_s,161593.221,tokens/s,2026-11-22,2
+RTX 4070 SUPER,1,vram-copy,gb_per_s,429.246,GB/s,2026-11-22,2
+RTX 4080 SUPER,1,matmul-fp16,tflops,102.691,TFLOPS,2026-11-22,1
+RTX 4080 SUPER,1,matmul-fp32,tflops,32.156,TFLOPS,2026-11-22,1
+RTX 4080 SUPER,1,resnet50-infer,images_per_s,3895.902,images/s,2026-11-22,1
+RTX 4080 SUPER,1,transformer-fwd,tokens_per_s,204975.952,tokens/s,2026-11-22,1
+RTX 4080 SUPER,1,vram-copy,gb_per_s,625.922,GB/s,2026-11-22,1
+RTX A4000,1,matmul-fp16,tflops,62.154,TFLOPS,2026-11-22,2
+RTX A4000,1,matmul-fp32,tflops,9.443,TFLOPS,2026-11-22,2
+RTX A4000,1,resnet50-infer,images_per_s,1766.595,images/s,2026-11-22,2
+RTX A4000,1,transformer-fwd,tokens_per_s,110367.542,tokens/s,2026-11-22,2
+RTX A4000,1,vram-copy,gb_per_s,337.844,GB/s,2026-11-22,2
