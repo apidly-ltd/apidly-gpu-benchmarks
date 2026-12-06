@@ -18,6 +18,14 @@ configs:
 
 ![Transformer tokens per second across the measured GPU classes](./chart-transformer-tokens-per-second.png)
 
+**Quickstart (30 seconds, offline):**
+
+```bash
+git clone https://github.com/apidly-ltd/apidly-gpu-benchmarks && cd apidly-gpu-benchmarks
+python3 scripts/validate.py   # prints: OK: 65 rows
+python3 -c "import csv; print(next(csv.DictReader(open('data/benchmarks-2026-11.csv'))))"
+```
+
 Measured performance of 13 GPU classes on five synthetic tests, published by [APIDLY LTD](https://apidly.com) as the same figures shown on the "measured performance" section of its GPU pages. Runs took place on 21 and 22 November 2026.
 
 ## Files
@@ -61,3 +69,8 @@ Found a wrong number or want another GPU class measured? See [CONTRIBUTING.md](C
 ## Citation
 
 See [CITATION.cff](CITATION.cff). Apidly GPU benchmarks, November 2026. APIDLY LTD, 2026. https://apidly.com
+
+<!-- apidly-family -->
+---
+
+Part of [Apidly](https://apidly.com) by APIDLY LTD. Docs: [apidly.com/docs](https://apidly.com/docs). More open source: [CLI](https://github.com/apidly-ltd/apidly-cli) · [examples](https://github.com/apidly-ltd/apidly-examples) · [LangChain, LlamaIndex, Vercel AI SDK](https://github.com/apidly-ltd/apidly-integrations) · [JavaScript SDK](https://github.com/apidly-ltd/apidly-js) · [MCP server](https://github.com/apidly-ltd/apidly-mcp) · [Python SDK](https://github.com/apidly-ltd/apidly-python) · [voice agent](https://github.com/apidly-ltd/apidly-voice-agent) · [GPU budget desk](https://github.com/apidly-ltd/gpu-budget-desk) · [n8n node](https://github.com/apidly-ltd/n8n-nodes-apidly) · [GitHub Action](https://github.com/apidly-ltd/setup-apidly) · [Terraform provider](https://github.com/apidly-ltd/terraform-provider-apidly).

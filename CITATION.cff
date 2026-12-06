@@ -10,5 +10,6 @@ version: "2026-11"
 date-released: "2026-12-04"
 license: CC-BY-4.0
 url: "https://apidly.com"
+repository-code: "https://github.com/apidly-ltd/apidly-gpu-benchmarks"
 abstract: "Measured performance of 13 GPU classes on five synthetic tests (FP16 and FP32 matrix multiply, ResNet-50 inference, transformer forward pass, VRAM copy bandwidth), run on 21 and 22 November 2026."
 keywords: [gpu, benchmark, tflops, resnet-50, transformer, inference]
